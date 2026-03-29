@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Одноразовый таймер</string>
+    <string name="hint_seconds">Введите количество секунд</string>
+    <string name="btn_start_timer">Запустить таймер</string>
+    <string name="timer_running">Таймер запущен на %d сек.</string>
+    <string name="timer_finished">Таймер завершён!</string>
+    <string name="time_is_up">Время вышло</string>
+    <string name="channel_name">Timer Notifications</string>
+    <string name="channel_description">Уведомления таймера</string>
+    <string name="error_empty_input">Введите количество секунд</string>
+    <string name="error_invalid_input">Введите корректное число</string>
+</resources>
